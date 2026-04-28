@@ -1,0 +1,17 @@
+Thông tin về các file trong thư mục :
+
++) PPTX_Grop08 : File báo cáo PPT
++) Word_Group08 : File báo cáo Word
++) data/processed/pipeline_le.pkl : file chứa pipeline để transform dữ liệu cho model
++) data/processed/prod_ge_processed_le.csv : file chứa data để train model
++) data/processed/sample_data.csv : file chứa dữ liệu mẫu để thử chức năng của ứng dụng
++) model/random_forest_best.pkl : file model
++) app : file GUI
+
+Cách để mở GUI :
+B1. Bật file app.py
+B2 : Mở terminal lên và nhập dòng lệnh : streamlit run ./app.p
+B3 : Nhấn ctrl + chuột trái vào đường link tại dòng ‘Local URL :…’
+
+Lưu ý : Cần cài đặt trước thư viện streamlit trước khi chạy
+
